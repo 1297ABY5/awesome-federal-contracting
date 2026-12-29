@@ -99,6 +99,7 @@ Comparisons:
 - [Federal Acquisition Institute](https://www.fai.gov/) - Training used by the federal acquisition workforce.
 - [How to find opportunities on SAM.gov (OppBeacon guide)](https://oppbeacon.com/guides/how-to-find-federal-contract-opportunities-on-sam-gov) - Walkthrough of SAM.gov search filters.
 - [Sources sought vs. RFI vs. RFP vs. RFQ (OppBeacon guide)](https://oppbeacon.com/guides/sources-sought-vs-rfi-vs-rfp-vs-rfq) - What each notice type means and how to respond.
+- [Bid/No-Bid Decision Checklist](https://github.com/1297ABY5/bid-no-bid-decision-checklist) - Markdown checklist with 5 knockout checks and 12 weighted criteria for deciding whether to bid on a tender or RFP.
 
 ## Communities
 
